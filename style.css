@@ -1,0 +1,80 @@
+
+
+.roboto
+{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400; 
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.immagine-sfondo 
+{
+
+    /* Percorso dell'immagine */
+    background-image: url('./media/immagine background.jpg');
+    background-repeat: repeat;
+    background-position:center;
+    background-size: 100px;
+    
+    
+}
+
+#titolo
+{
+    color:red;
+    font-family:Verdana,sans-serif;
+    font-size:  200px;
+    
+    
+}
+
+h2,h3,p  /* Seleziona h2, h3 e p contemporaneamente */
+{
+    font-family: 'Roboto', sans-serif;
+    color: blue;
+}
+    
+
+.navbar,ul,li 
+    { background-color: #92e40f; /* Colore di sfondo  */
+    color:blue; 
+    display: inline-block;
+    padding: 10px 15px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    }
+
+
+      
+article button {
+    background-color: #187de2; /* Colore di base Blu */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    
+    
+}
+
+/* Effetto al passaggio del mouse sul bottone */
+article button:hover {
+    background-color: #f0c714; /* Nuovo colore (Azzurro Vivace) */
+}
+
+
+/* Effetto al passaggio del mouse sui link della navbar */
+.navbar ul li a:hover {
+    background-color: #f1f2f6; /* Sfondo grigio chiarissimo */
+    color: #00a8ff;            /* Testo azzurro */
+    border-radius: 4px;
+}
+
+
+        
+    
+
+
